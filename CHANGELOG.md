@@ -15,7 +15,7 @@
 
 ## [0.3.0] - 2026-11-20
 
-DNS over TLS, and the AD bit. Tagged on GitHub; not yet on crates.io.
+DNS over TLS, and the AD bit. The first release on crates.io.
 
 ### Added
 
